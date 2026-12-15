@@ -1,0 +1,772 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Prodesk IT (IT &amp; Engineering Services) — Turn your ideas into powerful digital solutions with creative digital marketing, SEO services, and modern web engineering.">
+  <meta name="theme-color" content="#FFFFFF">
+  <title>Prodesk IT | IT &amp; Engineering Services — Digital Agency</title>
+  <link rel="icon" type="image/png" href="assets/images/prodesk-logo.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="min-h-screen antialiased">
+  <a
+    href="#main-content"
+    class="fixed -top-24 left-4 z-50 rounded-lg px-4 py-2.5 text-sm font-bold btn-primary-pro focus:top-4 transition-all"
+  >
+    Skip to main content
+  </a>
+
+  <!-- 1. Clean White Sticky Navigation Bar -->
+  <header id="site-header" class="site-header sticky top-0 z-40">
+    <div class="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-2.5 sm:px-6 lg:px-8">
+      <a href="#home" class="flex items-center gap-3 shrink-0 group">
+        <span class="brand-logo-wrap inline-flex items-center justify-center rounded-xl p-1">
+          <img
+            src="assets/images/prodesk-logo.png"
+            alt="Prodesk IT — IT and Engineering Services official logo"
+            width="400"
+            height="400"
+            class="h-10 w-10 sm:h-11 sm:w-11 aspect-square object-contain rounded-lg"
+            decoding="async"
+          >
+        </span>
+        <span class="hidden sm:flex flex-col leading-tight">
+          <span class="brand-title text-sm font-extrabold tracking-wider uppercase">PRODESK IT</span>
+          <span class="text-[10px] font-semibold tracking-[0.14em] uppercase text-body-pro">IT &amp; Engineering Services</span>
+        </span>
+      </a>
+
+      <div class="flex items-center gap-2 sm:gap-3.5">
+        <nav
+          id="primary-nav"
+          aria-label="Primary Navigation"
+          class="mobile-drawer absolute top-full left-0 right-0 px-5 py-5 lg:static lg:block lg:border-0 lg:bg-transparent lg:p-0 lg:shadow-none lg:opacity-100 lg:visible lg:translate-y-0"
+        >
+          <ul class="flex flex-col gap-1 lg:flex-row lg:items-center lg:gap-2">
+            <li><a href="#about" class="nav-link block rounded-lg px-3.5 py-2 text-sm font-semibold transition-colors">About</a></li>
+            <li><a href="#services" class="nav-link block rounded-lg px-3.5 py-2 text-sm font-semibold transition-colors">Services</a></li>
+            <li><a href="#why-us" class="nav-link block rounded-lg px-3.5 py-2 text-sm font-semibold transition-colors">Why Us</a></li>
+            <li><a href="#work" class="nav-link block rounded-lg px-3.5 py-2 text-sm font-semibold transition-colors">Our Work</a></li>
+            <li><a href="#contact" class="nav-link block rounded-lg px-3.5 py-2 text-sm font-semibold transition-colors">Contact</a></li>
+            <li class="mt-2 lg:hidden">
+              <a href="#contact" class="nav-cta btn-nav-talk inline-flex w-full items-center justify-center rounded-xl px-5 py-3 text-sm font-bold">
+                Let's Talk
+              </a>
+            </li>
+          </ul>
+        </nav>
+
+        <button
+          type="button"
+          id="theme-toggle"
+          class="theme-btn inline-flex h-11 w-11 items-center justify-center rounded-xl border transition-transform hover:-translate-y-0.5 cursor-pointer"
+          aria-label="Switch to dark mode"
+          aria-pressed="false"
+          title="Toggle light or dark mode"
+        >
+          <svg class="icon-sun" aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2"></path><path d="M12 20v2"></path>
+            <path d="m4.93 4.93 1.41 1.41"></path><path d="m17.66 17.66 1.41 1.41"></path>
+            <path d="M2 12h2"></path><path d="M20 12h2"></path>
+            <path d="m6.34 17.66-1.41 1.41"></path><path d="m19.07 4.93-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+        </button>
+
+        <a href="#contact" class="btn-nav-talk hidden lg:inline-flex items-center justify-center rounded-xl px-5 py-2.5 text-sm font-bold">
+          Let's Talk
+        </a>
+
+        <button
+          type="button"
+          id="menu-toggle"
+          class="menu-btn inline-flex h-11 w-11 items-center justify-center rounded-xl border lg:hidden cursor-pointer"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="primary-nav"
+        >
+          <svg class="icon-menu" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="4" y1="6" x2="20" y2="6"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="18" x2="20" y2="18"></line>
+          </svg>
+          <svg class="icon-close" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- 2. White Two-Column Hero Section (Team Meeting Photo Left + Brief CTA Right) -->
+    <section id="home" class="section-white relative overflow-hidden py-12 sm:py-16 lg:py-20">
+      <div class="hero-circle-decor pointer-events-none absolute -top-24 -right-24 h-80 w-80 rounded-full opacity-70" aria-hidden="true"></div>
+
+      <div class="mx-auto grid max-w-7xl grid-cols-1 items-center gap-10 px-4 sm:px-6 lg:grid-cols-12 lg:gap-14 lg:px-8">
+        <!-- Hero Left Column: Professional Team Meeting Photography + Decorative Circle -->
+        <div class="reveal relative lg:col-span-6">
+          <div class="hero-circle-decor pointer-events-none absolute -bottom-8 -left-8 h-72 w-72 rounded-full -z-10" aria-hidden="true"></div>
+          <figure class="media-frame rounded-3xl aspect-[4/3]">
+            <img
+              src="assets/images/contact-meeting.webp"
+              alt="Prodesk IT leadership and creative team collaborating around a laptop in a bright modern agency meeting"
+              width="1200"
+              height="900"
+              class="h-full w-full object-cover object-[center_20%]"
+              fetchpriority="high"
+              decoding="async"
+            >
+          </figure>
+        </div>
+
+        <!-- Hero Right Column: Golden Intro, Headline, Supporting Copy & Project Brief Input -->
+        <div class="reveal relative lg:col-span-6">
+          <p class="gold-eyebrow">Share your goals, target timelines, or website URL.</p>
+
+          <h1 class="mt-4 text-[clamp(2.15rem,1.45rem+2.9vw,3.65rem)] font-extrabold leading-[1.08] tracking-[-0.025em]">
+            Let's Build Something Great Together
+          </h1>
+
+          <p class="mt-5 max-w-xl text-base leading-relaxed text-body-pro sm:text-lg">
+            Turn your ideas into powerful digital solutions with Prodesk IT.
+          </p>
+
+          <form id="hero-brief-form" class="mt-7 flex flex-col gap-3 sm:flex-row sm:items-stretch" novalidate>
+            <label for="hero-brief-input" class="sr-only">Share your project goal, timeline, or website URL</label>
+            <input
+              type="text"
+              id="hero-brief-input"
+              name="heroBrief"
+              class="form-field flex-1 rounded-xl px-4 py-3.5 text-sm"
+              placeholder="e.g. Redesign our SaaS website &amp; boost organic SEO..."
+            >
+            <button
+              type="submit"
+              class="btn-hero-gradient inline-flex shrink-0 items-center justify-center gap-2 rounded-xl px-6 py-3.5 text-sm font-bold cursor-pointer"
+            >
+              Send Project Brief &rarr;
+            </button>
+          </form>
+
+          <div class="mt-8 grid grid-cols-1 gap-4 border-t border-[var(--border-color)] pt-6 sm:grid-cols-3">
+            <div>
+              <p class="text-[11px] font-bold tracking-[0.1em] uppercase text-gold-pro">Strategy</p>
+              <p class="mt-1 text-sm font-semibold text-heading-pro">Digital Marketing</p>
+            </div>
+            <div>
+              <p class="text-[11px] font-bold tracking-[0.1em] uppercase text-gold-pro">Visibility</p>
+              <p class="mt-1 text-sm font-semibold text-heading-pro">Search &amp; SEO</p>
+            </div>
+            <div>
+              <p class="text-[11px] font-bold tracking-[0.1em] uppercase text-gold-pro">Engineering</p>
+              <p class="mt-1 text-sm font-semibold text-heading-pro">Web Development</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. About Section -->
+    <section id="about" class="section-warm py-14 sm:py-20">
+      <div class="mx-auto grid max-w-7xl grid-cols-1 items-center gap-10 px-4 sm:px-6 lg:grid-cols-12 lg:gap-14 lg:px-8">
+        <div class="reveal lg:col-span-6">
+          <span class="gold-eyebrow">About Prodesk IT</span>
+          <h2 class="mt-3 text-[clamp(1.75rem,1.25rem+2vw,2.65rem)] font-extrabold leading-[1.15] tracking-tight">
+            Where Engineering Discipline Meets Thoughtful Brand Growth
+          </h2>
+          <p class="mt-4 text-base leading-relaxed text-body-pro sm:text-[1.03125rem]">
+            Rooted in Prodesk IT &mdash; IT &amp; Engineering Services, our digital marketing wing unites technical rigor with refined brand storytelling. We connect design, search architecture, and frontend engineering into cohesive digital ecosystems built to perform.
+          </p>
+
+          <div class="mt-7 grid grid-cols-1 gap-4 sm:grid-cols-2">
+            <div class="pro-card rounded-2xl p-5">
+              <p class="text-[11px] font-bold tracking-[0.1em] uppercase text-gold-pro">01 / Foundation</p>
+              <h3 class="mt-2 text-base font-bold">Technology-Backed</h3>
+              <p class="mt-1.5 text-sm leading-relaxed text-body-pro">Semantic markup, responsive architecture, and reliable speed across devices.</p>
+            </div>
+            <div class="pro-card rounded-2xl p-5">
+              <p class="text-[11px] font-bold tracking-[0.1em] uppercase text-gold-pro">02 / Growth</p>
+              <h3 class="mt-2 text-base font-bold">Audience-Focused</h3>
+              <p class="mt-1.5 text-sm leading-relaxed text-body-pro">Creative campaigns and search strategy grounded in measurable engagement.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="reveal lg:col-span-6">
+          <figure class="media-frame rounded-3xl aspect-[4/3]">
+            <img
+              src="assets/images/about-workspace.webp"
+              alt="Collaborative Prodesk IT team reviewing digital strategy together around a modern office display"
+              width="1200"
+              height="900"
+              loading="lazy"
+              decoding="async"
+              class="h-full w-full object-cover object-[center_22%]"
+            >
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Services Overview Section -->
+    <section id="services" class="section-white py-14 sm:py-16">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="reveal grid grid-cols-1 gap-6 lg:grid-cols-12 lg:items-end">
+          <div class="lg:col-span-7">
+            <span class="gold-eyebrow">Our Services</span>
+            <h2 class="mt-3 text-[clamp(1.75rem,1.25rem+2vw,2.65rem)] font-extrabold leading-[1.15] tracking-tight">
+              Three Specialized Disciplines, Built to Work Together
+            </h2>
+          </div>
+          <p class="text-sm leading-relaxed text-body-pro sm:text-base lg:col-span-5">
+            Each service is structured around clear business outcomes: expanding brand visibility, capturing high-intent organic search, and crafting fast web interfaces.
+          </p>
+        </div>
+
+        <div class="reveal mt-9 grid grid-cols-1 gap-6 md:grid-cols-3">
+          <a href="#service-digital-marketing" class="pro-card pro-card-interactive group rounded-2xl p-6 flex flex-col justify-between">
+            <div>
+              <span class="gold-icon-badge inline-flex h-11 w-11 items-center justify-center rounded-xl">
+                <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/></svg>
+              </span>
+              <h3 class="mt-4 text-xl font-bold">Digital Marketing</h3>
+              <p class="mt-2 text-sm leading-relaxed text-body-pro">
+                Campaign management, social media marketing and brand growth.
+              </p>
+            </div>
+            <span class="mt-5 inline-flex items-center gap-2 text-sm font-bold text-gold-pro group-hover:translate-x-1 transition-transform">
+              Explore Showcase
+              <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </span>
+          </a>
+
+          <a href="#service-seo" class="pro-card pro-card-interactive group rounded-2xl p-6 flex flex-col justify-between">
+            <div>
+              <span class="gold-icon-badge inline-flex h-11 w-11 items-center justify-center rounded-xl">
+                <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+              </span>
+              <h3 class="mt-4 text-xl font-bold">SEO Services</h3>
+              <p class="mt-2 text-sm leading-relaxed text-body-pro">
+                Search optimization, keyword research and website visibility.
+              </p>
+            </div>
+            <span class="mt-5 inline-flex items-center gap-2 text-sm font-bold text-gold-pro group-hover:translate-x-1 transition-transform">
+              Explore Showcase
+              <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </span>
+          </a>
+
+          <a href="#service-web-dev" class="pro-card pro-card-interactive group rounded-2xl p-6 flex flex-col justify-between">
+            <div>
+              <span class="gold-icon-badge inline-flex h-11 w-11 items-center justify-center rounded-xl">
+                <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+              </span>
+              <h3 class="mt-4 text-xl font-bold">Web Development</h3>
+              <p class="mt-2 text-sm leading-relaxed text-body-pro">
+                Responsive websites, modern interfaces and scalable web solutions.
+              </p>
+            </div>
+            <span class="mt-5 inline-flex items-center gap-2 text-sm font-bold text-gold-pro group-hover:translate-x-1 transition-transform">
+              Explore Showcase
+              <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Digital Marketing Showcase (Editorial Split-Screen) -->
+    <section id="service-digital-marketing" class="section-warm py-14 sm:py-20">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="reveal pro-card overflow-hidden rounded-3xl">
+          <div class="grid grid-cols-1 lg:grid-cols-12">
+            <div class="media-frame border-0 rounded-none aspect-[4/3] lg:aspect-auto lg:col-span-6">
+              <img
+                src="assets/images/digital-marketing.webp"
+                alt="Marketing strategist analyzing campaign performance metrics and channel analytics on a laptop"
+                width="1080"
+                height="720"
+                loading="lazy"
+                decoding="async"
+                class="h-full w-full object-cover object-center"
+              >
+            </div>
+
+            <div class="flex flex-col justify-between p-6 sm:p-10 lg:col-span-6 lg:p-12">
+              <div>
+                <span class="gold-eyebrow">01 / Digital Marketing</span>
+                <h2 class="mt-3 text-[clamp(1.65rem,1.2rem+1.6vw,2.4rem)] font-extrabold leading-tight">
+                  Editorial Campaign Strategy &amp; Brand Growth
+                </h2>
+                <p class="mt-4 text-base leading-relaxed text-body-pro">
+                  Campaign management, social media marketing and brand growth designed to turn attention into lasting customer trust.
+                </p>
+
+                <dl class="mt-7 divide-y divide-[var(--border-color)] border-y border-[var(--border-color)]">
+                  <div class="py-3.5 flex items-baseline gap-4">
+                    <dt class="text-xs font-extrabold tracking-widest text-gold-pro shrink-0">01</dt>
+                    <dd class="text-sm font-medium text-heading-pro">Audience-targeted social and multi-channel campaign management</dd>
+                  </div>
+                  <div class="py-3.5 flex items-baseline gap-4">
+                    <dt class="text-xs font-extrabold tracking-widest text-gold-pro shrink-0">02</dt>
+                    <dd class="text-sm font-medium text-heading-pro">Cohesive brand positioning with clear editorial storytelling</dd>
+                  </div>
+                  <div class="py-3.5 flex items-baseline gap-4">
+                    <dt class="text-xs font-extrabold tracking-widest text-gold-pro shrink-0">03</dt>
+                    <dd class="text-sm font-medium text-heading-pro">Conversion funnel tracking and continuous campaign refinement</dd>
+                  </div>
+                </dl>
+              </div>
+
+              <div class="mt-7">
+                <a href="#contact" class="service-select-cta btn-primary-pro inline-flex items-center gap-2 rounded-xl px-6 py-3 text-sm font-bold" data-service="Digital Marketing">
+                  Plan a Campaign
+                  <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. SEO Services Showcase (Panoramic Image + Elevated Content Panel) -->
+    <section id="service-seo" class="section-white py-14 sm:py-20">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="reveal">
+          <figure class="media-frame rounded-3xl aspect-[16/10] sm:aspect-[21/9]">
+            <img
+              src="assets/images/seo-service.webp"
+              alt="Digital analytics workspace displaying search traffic performance, user trends, and top geographic markets"
+              width="1080"
+              height="720"
+              loading="lazy"
+              decoding="async"
+              class="h-full w-full object-cover object-center"
+            >
+          </figure>
+
+          <div class="pro-card relative z-10 mx-auto -mt-10 w-[94%] rounded-2xl p-6 sm:-mt-16 sm:p-9 lg:-mt-20 lg:w-[90%] lg:p-10">
+            <div class="grid grid-cols-1 gap-8 lg:grid-cols-12 lg:items-center">
+              <div class="lg:col-span-5">
+                <span class="gold-eyebrow">02 / SEO Services</span>
+                <h2 class="mt-3 text-[clamp(1.6rem,1.2rem+1.5vw,2.25rem)] font-extrabold leading-tight">
+                  Search Optimization &amp; Website Visibility
+                </h2>
+                <p class="mt-3 text-sm leading-relaxed text-body-pro sm:text-base">
+                  Search optimization, keyword research and website visibility engineered so high-intent customers find your business organically.
+                </p>
+                <div class="mt-6">
+                  <a href="#contact" class="service-select-cta btn-primary-pro inline-flex items-center gap-2 rounded-xl px-6 py-3 text-sm font-bold" data-service="SEO Services">
+                    Improve Search Visibility
+                    <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                  </a>
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 gap-3.5 sm:grid-cols-3 lg:col-span-7">
+                <div class="pro-chip rounded-xl p-4">
+                  <p class="text-[11px] font-bold tracking-wider uppercase text-gold-pro">Research</p>
+                  <h3 class="mt-1.5 text-sm font-bold">Keyword Intent</h3>
+                  <p class="mt-1 text-xs leading-relaxed text-body-pro">Align landing page structure with high-value buyer queries.</p>
+                </div>
+                <div class="pro-chip rounded-xl p-4">
+                  <p class="text-[11px] font-bold tracking-wider uppercase text-gold-pro">Technical</p>
+                  <h3 class="mt-1.5 text-sm font-bold">Site Architecture</h3>
+                  <p class="mt-1 text-xs leading-relaxed text-body-pro">Clean semantic HTML, metadata clarity, and fast crawlability.</p>
+                </div>
+                <div class="pro-chip rounded-xl p-4">
+                  <p class="text-[11px] font-bold tracking-wider uppercase text-gold-pro">Insights</p>
+                  <h3 class="mt-1.5 text-sm font-bold">Growth Tracking</h3>
+                  <p class="mt-1 text-xs leading-relaxed text-body-pro">Ongoing search performance monitoring and rank refinement.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Web Development Services Showcase (Dual Visual Showcase + Spec Row) -->
+    <section id="service-web-dev" class="section-warm py-14 sm:py-20">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="reveal grid grid-cols-1 gap-6 lg:grid-cols-12 lg:items-end">
+          <div class="lg:col-span-7">
+            <span class="gold-eyebrow">03 / Web Development</span>
+            <h2 class="mt-3 text-[clamp(1.65rem,1.2rem+1.6vw,2.45rem)] font-extrabold leading-tight">
+              Responsive Websites &amp; Scalable Web Solutions
+            </h2>
+          </div>
+          <div class="flex flex-col gap-4 lg:col-span-5 lg:items-end lg:text-right">
+            <p class="text-sm leading-relaxed text-body-pro sm:text-base">
+              Modern interfaces and scalable web solutions engineered for speed, accessibility, and lasting visual polish.
+            </p>
+            <a href="#contact" class="service-select-cta btn-primary-pro inline-flex items-center gap-2 self-start lg:self-end rounded-xl px-6 py-3 text-sm font-bold" data-service="Web Development">
+              Launch a Web Project
+              <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="reveal mt-9 grid grid-cols-1 gap-5 lg:grid-cols-12">
+          <figure class="media-frame rounded-2xl aspect-[16/10] lg:col-span-8">
+            <img
+              src="assets/images/web-development.webp"
+              alt="Developers working on modern multi-monitor desktop coding setups in an agency office"
+              width="1080"
+              height="720"
+              loading="lazy"
+              decoding="async"
+              class="h-full w-full object-cover object-center"
+            >
+          </figure>
+          <figure class="media-frame rounded-2xl aspect-[16/10] lg:aspect-auto lg:col-span-4">
+            <img
+              src="assets/images/work-engineering.webp"
+              alt="Structured frontend code on a dark engineering workstation display"
+              width="1080"
+              height="720"
+              loading="lazy"
+              decoding="async"
+              class="h-full w-full object-cover object-center"
+            >
+          </figure>
+        </div>
+
+        <div class="reveal mt-5 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          <div class="pro-card rounded-2xl p-5">
+            <h3 class="text-sm font-bold">Mobile-First Layouts</h3>
+            <p class="mt-1.5 text-xs leading-relaxed text-body-pro">Fluid CSS Grid &amp; Flexbox layouts built cleanly from 320px to 1440px+.</p>
+          </div>
+          <div class="pro-card rounded-2xl p-5">
+            <h3 class="text-sm font-bold">Accessible Engineering</h3>
+            <p class="mt-1.5 text-xs leading-relaxed text-body-pro">Semantic landmarks, keyboard navigation, and verified color contrast.</p>
+          </div>
+          <div class="pro-card rounded-2xl p-5">
+            <h3 class="text-sm font-bold">Optimized Media</h3>
+            <p class="mt-1.5 text-xs leading-relaxed text-body-pro">Modern WebP assets, lazy loading, and zero layout shifts.</p>
+          </div>
+          <div class="pro-card rounded-2xl p-5">
+            <h3 class="text-sm font-bold">Clean Maintainable Code</h3>
+            <p class="mt-1.5 text-xs leading-relaxed text-body-pro">Modular Tailwind CSS &amp; Vanilla JavaScript ready to scale.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Why Choose Us Section (Clean White Background + Golden Icons) -->
+    <section id="why-us" class="section-white py-14 sm:py-20">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="reveal grid grid-cols-1 gap-6 lg:grid-cols-12 lg:items-end">
+          <div class="lg:col-span-7">
+            <span class="gold-eyebrow">Why Choose Us</span>
+            <h2 class="mt-3 text-[clamp(1.75rem,1.25rem+2vw,2.65rem)] font-extrabold leading-tight">
+              Engineering Rigor Paired With Agency Craft
+            </h2>
+          </div>
+          <p class="text-sm leading-relaxed text-body-pro sm:text-base lg:col-span-5">
+            Every engagement combines clear communication, disciplined technical execution, and cohesive digital strategy.
+          </p>
+        </div>
+
+        <div class="reveal mt-10 grid grid-cols-1 gap-5 md:grid-cols-2 lg:grid-cols-4">
+          <article class="pro-card pro-card-interactive rounded-2xl p-6">
+            <span class="gold-icon-badge inline-flex h-11 w-11 items-center justify-center rounded-xl">
+              <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"/><path d="m9 12 2 2 4-4"/></svg>
+            </span>
+            <h3 class="mt-4 text-lg font-bold">Engineering DNA</h3>
+            <p class="mt-2 text-sm leading-relaxed text-body-pro">
+              Rooted in IT &amp; Engineering Services, every landing page and digital asset is built on standards-compliant code.
+            </p>
+          </article>
+
+          <article class="pro-card pro-card-interactive rounded-2xl p-6">
+            <span class="gold-icon-badge inline-flex h-11 w-11 items-center justify-center rounded-xl">
+              <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+            </span>
+            <h3 class="mt-4 text-lg font-bold">Unified Growth Stack</h3>
+            <p class="mt-2 text-sm leading-relaxed text-body-pro">
+              Design, SEO, and campaign messaging work together so organic and paid traffic convert smoothly.
+            </p>
+          </article>
+
+          <article class="pro-card pro-card-interactive rounded-2xl p-6">
+            <span class="gold-icon-badge inline-flex h-11 w-11 items-center justify-center rounded-xl">
+              <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+            </span>
+            <h3 class="mt-4 text-lg font-bold">Device-Wide Polish</h3>
+            <p class="mt-2 text-sm leading-relaxed text-body-pro">
+              Responsive layouts verified across compact Android smartphones, tablets, laptops, and wide desktops.
+            </p>
+          </article>
+
+          <article class="pro-card pro-card-interactive rounded-2xl p-6">
+            <span class="gold-icon-badge inline-flex h-11 w-11 items-center justify-center rounded-xl">
+              <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+            </span>
+            <h3 class="mt-4 text-lg font-bold">Accessible by Default</h3>
+            <p class="mt-2 text-sm leading-relaxed text-body-pro">
+              High-contrast light and dark themes, visible focus states, semantic landmarks, and keyboard support.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. Portfolio / Our Work Showcase -->
+    <section id="work" class="section-warm py-14 sm:py-20">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="reveal flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
+          <div class="max-w-2xl">
+            <span class="gold-eyebrow">Our Work</span>
+            <h2 class="mt-3 text-[clamp(1.75rem,1.25rem+2vw,2.65rem)] font-extrabold leading-tight">
+              Featured Digital Capabilities &amp; Project Showcase
+            </h2>
+          </div>
+          <a href="#contact" class="text-sm font-bold text-gold-pro hover:underline">
+            Request a tailored capability walkthrough &rarr;
+          </a>
+        </div>
+
+        <div class="reveal mt-10 grid grid-cols-1 gap-6 lg:grid-cols-12">
+          <article class="pro-card pro-card-interactive overflow-hidden rounded-2xl lg:col-span-7 flex flex-col">
+            <div class="media-frame border-0 rounded-none aspect-[16/10]">
+              <img
+                src="assets/images/work-platform.webp"
+                alt="Modern desktop monitor and laptop workstation showcasing responsive web platform design"
+                width="1080"
+                height="720"
+                loading="lazy"
+                decoding="async"
+                class="h-full w-full object-cover object-center"
+              >
+            </div>
+            <div class="p-6 sm:p-7 flex-1 flex flex-col justify-between">
+              <div>
+                <span class="text-[11px] font-bold tracking-[0.1em] uppercase text-gold-pro">Web Development &bull; UX Architecture</span>
+                <h3 class="mt-2 text-xl font-bold">Modern Agency Web Platform</h3>
+                <p class="mt-2 text-sm leading-relaxed text-body-pro">
+                  A conversion-focused, dual-theme digital agency flagship combining expressive editorial layouts, fast WebP imagery, and zero-framework runtime overhead.
+                </p>
+              </div>
+              <div class="mt-5 flex flex-wrap gap-2">
+                <span class="pro-chip rounded-lg px-3 py-1 text-xs font-semibold">HTML5 &amp; Tailwind CSS</span>
+                <span class="pro-chip rounded-lg px-3 py-1 text-xs font-semibold">WCAG AA Contrast</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="pro-card pro-card-interactive overflow-hidden rounded-2xl lg:col-span-5 flex flex-col">
+            <div class="media-frame border-0 rounded-none aspect-[16/10] lg:aspect-[4/3]">
+              <img
+                src="assets/images/about-workspace.webp"
+                alt="Agency strategists collaborating over search and content systems in a modern office"
+                width="1200"
+                height="900"
+                loading="lazy"
+                decoding="async"
+                class="h-full w-full object-cover object-[center_22%]"
+              >
+            </div>
+            <div class="p-6 sm:p-7 flex-1 flex flex-col justify-between">
+              <div>
+                <span class="text-[11px] font-bold tracking-[0.1em] uppercase text-gold-pro">SEO &amp; Content Strategy</span>
+                <h3 class="mt-2 text-xl font-bold">Search-First Frontend System</h3>
+                <p class="mt-2 text-sm leading-relaxed text-body-pro">
+                  Structured semantic hierarchies, optimized asset loading, and clean metadata engineered for crawlability and rapid first paint.
+                </p>
+              </div>
+              <div class="mt-5 flex flex-wrap gap-2">
+                <span class="pro-chip rounded-lg px-3 py-1 text-xs font-semibold">Technical SEO</span>
+                <span class="pro-chip rounded-lg px-3 py-1 text-xs font-semibold">WebP Media</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. Contact Section (White Background + Rounded White Inputs + Black Submit with Gold Hover) -->
+    <section id="contact" class="section-white py-14 sm:py-20">
+      <div class="mx-auto grid max-w-7xl grid-cols-1 items-center gap-10 px-4 sm:px-6 lg:grid-cols-12 lg:gap-14 lg:px-8">
+        <div class="reveal lg:col-span-6">
+          <span class="gold-eyebrow">Contact Us</span>
+          <h2 class="mt-3 text-[clamp(1.75rem,1.25rem+2vw,2.65rem)] font-extrabold leading-tight">
+            Let's Discuss Your Digital Goals
+          </h2>
+          <p class="mt-3.5 text-base leading-relaxed text-body-pro">
+            Share your project requirements, timeline, or target audience. Select a core service area and send a brief note to start the conversation.
+          </p>
+
+          <figure class="media-frame mt-7 rounded-3xl aspect-[4/3]">
+            <img
+              src="assets/images/hero-workspace.webp"
+              alt="Prodesk IT digital strategist working across dual screens in a bright contemporary office"
+              width="1400"
+              height="1050"
+              loading="lazy"
+              decoding="async"
+              class="h-full w-full object-cover object-center"
+            >
+          </figure>
+        </div>
+
+        <div class="reveal lg:col-span-6">
+          <div class="pro-card rounded-3xl p-6 sm:p-9">
+            <h3 class="text-xl font-bold">Project Inquiry Brief</h3>
+            <p class="mt-1.5 text-sm text-body-pro">
+              Choose a service below or click any showcase CTA to pre-fill your focus area.
+            </p>
+
+            <form id="contact-form" class="mt-6 space-y-4" novalidate>
+              <div>
+                <label for="full-name" class="form-label-pro block text-sm font-semibold">Full Name</label>
+                <input
+                  type="text"
+                  id="full-name"
+                  name="fullName"
+                  class="form-field mt-1.5 w-full rounded-xl px-4 py-3 text-sm"
+                  placeholder="Enter your full name"
+                  autocomplete="name"
+                  required
+                >
+              </div>
+
+              <div>
+                <label for="email" class="form-label-pro block text-sm font-semibold">Work Email</label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  class="form-field mt-1.5 w-full rounded-xl px-4 py-3 text-sm"
+                  placeholder="you@company.com"
+                  autocomplete="email"
+                  required
+                >
+              </div>
+
+              <div>
+                <label for="service-select" class="form-label-pro block text-sm font-semibold">Service Focus</label>
+                <select id="service-select" name="service" class="form-field mt-1.5 w-full rounded-xl px-4 py-3 text-sm" required>
+                  <option value="Digital Marketing">Digital Marketing</option>
+                  <option value="SEO Services">SEO Services</option>
+                  <option value="Web Development">Web Development</option>
+                </select>
+              </div>
+
+              <div>
+                <label for="message" class="form-label-pro block text-sm font-semibold">Project Details</label>
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="4"
+                  class="form-field mt-1.5 w-full rounded-xl px-4 py-3 text-sm"
+                  placeholder="Share your goals, target timeline, or website URL..."
+                  required
+                ></textarea>
+              </div>
+
+              <button type="submit" class="btn-primary-pro w-full rounded-xl px-6 py-3.5 text-sm font-bold cursor-pointer">
+                Send Project Brief
+              </button>
+
+              <p id="form-status" class="min-h-[1.5rem] text-sm font-semibold" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 11. Deep Black 4-Column Premium Footer (#101114) -->
+  <footer class="prodesk-footer pt-14 pb-8">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 gap-8 pb-12 md:grid-cols-2 lg:grid-cols-12 lg:gap-0 lg:divide-x lg:divide-[#34343A]">
+        <!-- Column 1: Company Branding -->
+        <div class="lg:col-span-4 lg:pr-8">
+          <a href="#home" class="inline-flex items-center gap-3.5">
+            <span class="footer-gold-square inline-flex h-12 w-12 shrink-0 items-center justify-center rounded-xl text-2xl font-black tracking-tight shadow-md" aria-hidden="true">
+              P
+            </span>
+            <span class="flex flex-col leading-tight">
+              <span class="text-base font-extrabold tracking-wider text-white uppercase">PRODESK IT</span>
+              <span class="text-[11px] font-semibold tracking-[0.14em] text-[#D0D0D0] uppercase">IT &amp; ENGINEERING SERVICES</span>
+            </span>
+          </a>
+          <p class="mt-5 max-w-sm text-sm leading-relaxed text-[#D0D0D0]">
+            Creative digital marketing, search visibility, and modern web engineering solutions to help ambitious businesses grow.
+          </p>
+        </div>
+
+        <!-- Column 2: COMPANY -->
+        <nav class="lg:col-span-3 lg:px-8" aria-label="Footer Company Navigation">
+          <h2 class="footer-heading-gold text-xs font-bold tracking-[0.14em] uppercase">COMPANY</h2>
+          <ul class="mt-4 space-y-2.5 text-sm">
+            <li><a href="#home" class="footer-link-item inline-block">Home</a></li>
+            <li><a href="#about" class="footer-link-item inline-block">About</a></li>
+            <li><a href="#why-us" class="footer-link-item inline-block">Why Prodesk IT</a></li>
+            <li><a href="#work" class="footer-link-item inline-block">Our Work</a></li>
+            <li><a href="#contact" class="footer-link-item inline-block">Contact</a></li>
+          </ul>
+        </nav>
+
+        <!-- Column 3: SERVICES -->
+        <nav class="lg:col-span-2 lg:px-8" aria-label="Footer Services Navigation">
+          <h2 class="footer-heading-gold text-xs font-bold tracking-[0.14em] uppercase">SERVICES</h2>
+          <ul class="mt-4 space-y-2.5 text-sm">
+            <li><a href="#service-digital-marketing" class="footer-link-item inline-block">Digital Marketing</a></li>
+            <li><a href="#service-seo" class="footer-link-item inline-block">SEO Services</a></li>
+            <li><a href="#service-web-dev" class="footer-link-item inline-block">Web Development</a></li>
+          </ul>
+        </nav>
+
+        <!-- Column 4: CONNECT -->
+        <div class="lg:col-span-3 lg:pl-8">
+          <h2 class="footer-heading-gold text-xs font-bold tracking-[0.14em] uppercase">CONNECT</h2>
+          <p class="mt-4 text-sm text-[#D0D0D0]">
+            Follow us for updates and more!
+          </p>
+          <ul class="mt-4 flex flex-wrap gap-3">
+            <li>
+              <a href="#contact" aria-label="Prodesk IT on LinkedIn" class="footer-social-btn inline-flex h-10 w-10 items-center justify-center rounded-full">
+                <svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+              </a>
+            </li>
+            <li>
+              <a href="#contact" aria-label="Prodesk IT on X" class="footer-social-btn inline-flex h-10 w-10 items-center justify-center rounded-full">
+                <svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l11.733 16h4.267l-11.733 -16z"/><path d="M4 20l6.768 -6.768m2.46 -2.46l6.772 -6.772"/></svg>
+              </a>
+            </li>
+            <li>
+              <a href="#contact" aria-label="Prodesk IT on Instagram" class="footer-social-btn inline-flex h-10 w-10 items-center justify-center rounded-full">
+                <svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+              </a>
+            </li>
+            <li>
+              <a href="#contact" aria-label="Prodesk IT on YouTube" class="footer-social-btn inline-flex h-10 w-10 items-center justify-center rounded-full">
+                <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/></svg>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Footer Bottom: Thin Golden Divider + Copyright + Golden Outlined Back to Top -->
+      <div class="footer-gold-divider flex flex-col gap-4 pt-6 sm:flex-row sm:items-center sm:justify-between">
+        <p class="text-xs text-[#D0D0D0]">&copy; 2026 Prodesk IT. All Rights Reserved.</p>
+        <a href="#home" class="btn-back-top inline-flex items-center justify-center self-start sm:self-auto rounded-lg px-4 py-2 text-xs font-bold">
+          Back to Top &uarr;
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js" defer></script>
+</body>
+</html>

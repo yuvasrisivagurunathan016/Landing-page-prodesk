@@ -1,0 +1,21 @@
+{
+  "name": "prodesk-it",
+  "version": "2.0.0",
+  "description": "Prodesk IT (IT & Engineering Services) digital marketing agency landing page built with HTML5, Tailwind CSS, and Vanilla JavaScript.",
+  "scripts": {
+    "build:css": "tailwindcss -i ./src/input.css -o ./css/style.css --minify",
+    "watch:css": "tailwindcss -i ./src/input.css -o ./css/style.css --watch"
+  },
+  "keywords": [
+    "prodesk-it",
+    "digital-marketing",
+    "seo",
+    "web-development",
+    "tailwindcss"
+  ],
+  "license": "ISC",
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.2.2",
+    "tailwindcss": "^4.2.2"
+  }
+}
